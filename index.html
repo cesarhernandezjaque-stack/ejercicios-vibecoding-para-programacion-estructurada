@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
-<title>Tetris de arena Vectorial</title>
+<title>Tetris de arena</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
-html,body{height:100%;overflow:hidden;background:#1a2332;color:#fbeecb;font-family:"Trebuchet MS",system-ui,sans-serif;touch-action:none}
+html,body{height:100%;overflow:hidden;background:#24384a;color:#fbeecb;font-family:"Trebuchet MS",system-ui,sans-serif;touch-action:none}
 #app{height:100%;max-width:480px;margin:auto;display:flex;flex-direction:column;gap:8px;padding:max(8px,env(safe-area-inset-top)) 10px max(10px,env(safe-area-inset-bottom))}
 header{display:flex;justify-content:space-between;align-items:center;font-size:13px}
 header b{display:block;font-size:20px}
@@ -18,15 +18,15 @@ header b{display:block;font-size:20px}
 #son{width:40px;height:40px;font-size:18px}
 #next{width:48px;height:48px;image-rendering:pixelated}
 #zona{flex:1;min-height:0;display:flex;justify-content:center;align-items:center;position:relative}
-#juego{height:100%;max-width:100%;aspect-ratio:1/2;object-fit:contain;image-rendering:pixelated;background:#0d1520;border:4px solid #d4af37;border-radius:8px;box-shadow:0 0 20px rgba(0,0,0,.5)}
-#aviso{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:14px;background:#0d1520f0;z-index:10;text-align:center;padding:20px}
-#aviso h1{font-size:32px;color:#d4af37}
+#juego{height:100%;max-width:100%;aspect-ratio:1/2;object-fit:contain;image-rendering:pixelated;background:#132331;border:3px solid #c9a15b;border-radius:4px}
+#aviso{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:14px;background:#132331e6;text-align:center;padding:20px}
+#aviso h1{font-size:28px}
 #aviso p{max-width:270px;line-height:1.4}
 #controles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 button{font-family:inherit;font-weight:bold;font-size:26px;height:58px;border:0;border-radius:14px;background:#e8c47c;color:#24384a;box-shadow:0 4px 0 #9c7436}
 button:active,button.on{transform:translateY(3px);box-shadow:0 1px 0 #9c7436}
 button.txt{font-size:17px}
-#empezar{padding:0 36px;font-size:24px;background:#d4af37;color:#fff}
+#empezar{padding:0 36px;font-size:20px}
 </style>
 </head>
 <body>
